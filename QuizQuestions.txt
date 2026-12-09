@@ -1,0 +1,29 @@
+6
+1
+(True/False)A java method does not always need the set of parenthesis at
+the end of its name.
+false
+7
+2
+Which word means that a variable cannot be accessed outside its class? a.
+public b. private c. hidden d. solo
+b
+8
+3
+A _______ is the method that builds a class?
+constructor
+5
+3
+Every good class has _________ and behaviors?
+attributes
+10
+2
+What keyboard characters can variables NOT start with? a. Numbers b.
+underscores c. capital letters d. lowercase letters
+a
+15
+1
+(True/False)The only type of method that does not need a return type is
+the constructor.
+true
+5
